@@ -1,0 +1,116 @@
+{
+  "garageId": "Garage-A",
+  "totalSensors": 60,
+  "availableSensors": 60,
+  "sections": {
+    "Section-1": {
+      "sectionId": "Section-1",
+      "totalSensors": 20,
+      "availableSensors": 20,
+      "availableSpacesQueue": [
+        "S1-01","S1-02","S1-03","S1-04","S1-05",
+        "S1-06","S1-07","S1-08","S1-09","S1-10",
+        "S1-11","S1-12","S1-13","S1-14","S1-15",
+        "S1-16","S1-17","S1-18","S1-19","S1-20"
+      ],
+      "sensors": {
+        "S1-01": { "sensorId": "S1-01", "status": "VACANT", "handicapped": "True"},
+        "S1-02": { "sensorId": "S1-02", "status": "VACANT", "handicapped": "True" },
+        "S1-03": { "sensorId": "S1-03", "status": "VACANT", "handicapped": "False" },
+        "S1-04": { "sensorId": "S1-04", "status": "VACANT", "handicapped": "False" },
+        "S1-05": { "sensorId": "S1-05", "status": "VACANT", "handicapped": "False" },
+        "S1-06": { "sensorId": "S1-06", "status": "VACANT", "handicapped": "False" },
+        "S1-07": { "sensorId": "S1-07", "status": "VACANT", "handicapped": "False" },
+        "S1-08": { "sensorId": "S1-08", "status": "VACANT", "handicapped": "False" },
+        "S1-09": { "sensorId": "S1-09", "status": "VACANT", "handicapped": "False" },
+        "S1-10": { "sensorId": "S1-10", "status": "VACANT", "handicapped": "False" },
+        "S1-11": { "sensorId": "S1-11", "status": "VACANT", "handicapped": "False" },
+        "S1-12": { "sensorId": "S1-12", "status": "VACANT", "handicapped": "False" },
+        "S1-13": { "sensorId": "S1-13", "status": "VACANT", "handicapped": "False" },
+        "S1-14": { "sensorId": "S1-14", "status": "VACANT", "handicapped": "False" },
+        "S1-15": { "sensorId": "S1-15", "status": "VACANT", "handicapped": "False" },
+        "S1-16": { "sensorId": "S1-16", "status": "VACANT", "handicapped": "False" },
+        "S1-17": { "sensorId": "S1-17", "status": "VACANT", "handicapped": "False" },
+        "S1-18": { "sensorId": "S1-18", "status": "VACANT", "handicapped": "False" },
+        "S1-19": { "sensorId": "S1-19", "status": "VACANT", "handicapped": "False" },
+        "S1-20": { "sensorId": "S1-20", "status": "VACANT", "handicapped": "False" }
+      }
+    },
+
+    "Section-2": {
+      "sectionId": "Section-2",
+      "totalSensors": 20,
+      "availableSensors": 20,
+      "availableSpacesQueue": [
+        "S2-01","S2-02","S2-03","S2-04","S2-05",
+        "S2-06","S2-07","S2-08","S2-09","S2-10",
+        "S2-11","S2-12","S2-13","S2-14","S2-15",
+        "S2-16","S2-17","S2-18","S2-19","S2-20"
+      ],
+      "sensors": {
+        "S2-01": { "sensorId": "S2-01", "status": "VACANT", "handicapped": "True" },
+        "S2-02": { "sensorId": "S2-02", "status": "VACANT", "handicapped": "True" },
+        "S2-03": { "sensorId": "S2-03", "status": "VACANT", "handicapped": "False" },
+        "S2-04": { "sensorId": "S2-04", "status": "VACANT", "handicapped": "False" },
+        "S2-05": { "sensorId": "S2-05", "status": "VACANT", "handicapped": "False" },
+        "S2-06": { "sensorId": "S2-06", "status": "VACANT", "handicapped": "False" },
+        "S2-07": { "sensorId": "S2-07", "status": "VACANT", "handicapped": "False" },
+        "S2-08": { "sensorId": "S2-08", "status": "VACANT", "handicapped": "False" },
+        "S2-09": { "sensorId": "S2-09", "status": "VACANT", "handicapped": "False" },
+        "S2-10": { "sensorId": "S2-10", "status": "VACANT", "handicapped": "False" },
+        "S2-11": { "sensorId": "S2-11", "status": "VACANT", "handicapped": "False" },
+        "S2-12": { "sensorId": "S2-12", "status": "VACANT", "handicapped": "False" },
+        "S2-13": { "sensorId": "S2-13", "status": "VACANT", "handicapped": "False" },
+        "S2-14": { "sensorId": "S2-14", "status": "VACANT", "handicapped": "False" },
+        "S2-15": { "sensorId": "S2-15", "status": "VACANT", "handicapped": "False" },
+        "S2-16": { "sensorId": "S2-16", "status": "VACANT", "handicapped": "False" },
+        "S2-17": { "sensorId": "S2-17", "status": "VACANT", "handicapped": "False" },
+        "S2-18": { "sensorId": "S2-18", "status": "VACANT", "handicapped": "False" },
+        "S2-19": { "sensorId": "S2-19", "status": "VACANT", "handicapped": "False" },
+        "S2-20": { "sensorId": "S2-20", "status": "VACANT", "handicapped": "False" }
+      }
+    },
+
+    "Section-3": {
+      "sectionId": "Section-3",
+      "totalSensors": 20,
+      "availableSensors": 20,
+      "availableSpacesQueue": [
+        "S3-01","S3-02","S3-03","S3-04","S3-05",
+        "S3-06","S3-07","S3-08","S3-09","S3-10",
+        "S3-11","S3-12","S3-13","S3-14","S3-15",
+        "S3-16","S3-17","S3-18","S3-19","S3-20"
+      ],
+      "sensors": {
+        "S3-01": { "sensorId": "S3-01", "status": "VACANT", "handicapped": "True"},
+        "S3-02": { "sensorId": "S3-02", "status": "VACANT", "handicapped": "False"},
+        "S3-03": { "sensorId": "S3-03", "status": "VACANT", "handicapped": "False"},
+        "S3-04": { "sensorId": "S3-04", "status": "VACANT", "handicapped": "False"},
+        "S3-05": { "sensorId": "S3-05", "status": "VACANT", "handicapped": "False"},
+        "S3-06": { "sensorId": "S3-06", "status": "VACANT", "handicapped": "False"},
+        "S3-07": { "sensorId": "S3-07", "status": "VACANT", "handicapped": "False"},
+        "S3-08": { "sensorId": "S3-08", "status": "VACANT", "handicapped": "False"},
+        "S3-09": { "sensorId": "S3-09", "status": "VACANT", "handicapped": "False"},
+        "S3-10": { "sensorId": "S3-10", "status": "VACANT", "handicapped": "False"},
+        "S3-11": { "sensorId": "S3-11", "status": "VACANT", "handicapped": "False"},
+        "S3-12": { "sensorId": "S3-12", "status": "VACANT", "handicapped": "False"},
+        "S3-13": { "sensorId": "S3-13", "status": "VACANT", "handicapped": "False"},
+        "S3-14": { "sensorId": "S3-14", "status": "VACANT", "handicapped": "False"},
+        "S3-15": { "sensorId": "S3-15", "status": "VACANT", "handicapped": "False"},
+        "S3-16": { "sensorId": "S3-16", "status": "VACANT", "handicapped": "False"},
+        "S3-17": { "sensorId": "S3-17", "status": "VACANT", "handicapped": "False"},
+        "S3-18": { "sensorId": "S3-18", "status": "VACANT", "handicapped": "False"},
+        "S3-19": { "sensorId": "S3-19", "status": "VACANT", "handicapped": "False"},
+        "S3-20": { "sensorId": "S3-20", "status": "VACANT", "handicapped": "False"}
+      }
+    }
+  },
+  "entryKiosks": [
+    "Entry-1",
+    "Entry-2"
+  ],
+  "exitKiosks": [
+    "Exit-1",
+    "Exit-2"
+  ]
+}
